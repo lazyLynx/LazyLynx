@@ -17,7 +17,7 @@
 
 - 🌱 I’m currently exploring **Machine Learning and Data Science**
 
-- 👨‍💻 All of my projects are available at [my github profile](https://github.com/renadrians)
+- 👨‍💻 All of my projects are available at [my github profile](https://github.com/LazyLynx)
 
 - 💬 Ask me about **Fullstack Web Development, Data Science, and Machine Learning**
 
